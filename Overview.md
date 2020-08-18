@@ -1,12 +1,17 @@
 # Keypering v0.1.0-alpha.0 Release
 
+<h2 align="center">Note</h2>
+
+<p align="center">
+  👉 <mark>Keypering is still under active development and considered to be a work in progress</mark> 👈
+</p>
+<p align="center">
+  While <a href="https://github.com/nervosnetwork/neuron/releases" target="_blank" rel="noopener noreferer">Neuron</a> is a mature desktop wallet in Nervos CKB ecosystem and is more suitable for users who are not quite familiar with CKB.
+</p>
+
+---
+
 Today, we're excited to publish [Keypering](https://nervosnetwork.github.io/keypering/#/), a brand new desktop wallet for Nervos Network CKB internal developers.
-
-## Note
-
-👉 <mark>Keypering is still under active development and considered to be a work in progress</mark> 👈
-
-While [Neuron](https://github.com/nervosnetwork/neuron/releases) is a mature desktop wallet in Nervos CKB ecosystem and is more suitable for users who are not quite familiar with CKB.
 
 ## Why Keypering
 
@@ -39,9 +44,8 @@ While [Neuron](https://github.com/nervosnetwork/neuron/releases) is a mature des
 
 ## Tutorials
 
-- [Video 1(Chinese)](https://drive.google.com/file/d/1om9zixMvASZ78mb7i1tQWirBbv8j-9pG/view?usp=sharing)
-- [Video 2(Chinese)](https://drive.google.com/file/d/1tOg5WkCRtdfLhSHi5NhCOCAddQnc6Lyy/view?usp=sharing)
-- [Slides](https://docs.google.com/presentation/d/1bswEhjSYwZZnUCF4rRL5x5vfOVXO_kDlbjsojsG94w8/edit?usp=sharing)
+- [How to Develop a CKB DApp with Keypering (Video, Chinese + English Subtitles)](https://youtu.be/i-gQ0enK5cY)
+- [How to Develop a CKB DApp with Keypering (Slides)](https://docs.google.com/presentation/d/1bswEhjSYwZZnUCF4rRL5x5vfOVXO_kDlbjsojsG94w8/edit?usp=sharing)
 
 ## Resources
 
