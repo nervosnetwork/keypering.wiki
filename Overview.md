@@ -41,7 +41,7 @@ While [Neuron](https://github.com/nervosnetwork/neuron/releases) is a mature des
 
 - [Video 1(Chinese)](https://drive.google.com/file/d/1om9zixMvASZ78mb7i1tQWirBbv8j-9pG/view?usp=sharing)
 - [Video 2(Chinese)](https://drive.google.com/file/d/1tOg5WkCRtdfLhSHi5NhCOCAddQnc6Lyy/view?usp=sharing)
-- [Slide](https://docs.google.com/presentation/d/1bswEhjSYwZZnUCF4rRL5x5vfOVXO_kDlbjsojsG94w8/edit?usp=sharing)
+- [Slides](https://docs.google.com/presentation/d/1bswEhjSYwZZnUCF4rRL5x5vfOVXO_kDlbjsojsG94w8/edit?usp=sharing)
 
 ## Resources
 
