@@ -37,7 +37,7 @@ While [Neuron](https://github.com/nervosnetwork/neuron/releases) is a mature des
   But Keypering is open to developers, internal functions can be invoked via devtools in the main window for debug.
 
 
-## Tutorial
+## Tutorials
 
 - [Video 1(Chinese)](https://drive.google.com/file/d/1om9zixMvASZ78mb7i1tQWirBbv8j-9pG/view?usp=sharing)
 - [Video 2(Chinese)](https://drive.google.com/file/d/1tOg5WkCRtdfLhSHi5NhCOCAddQnc6Lyy/view?usp=sharing)
