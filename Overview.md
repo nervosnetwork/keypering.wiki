@@ -1,5 +1,7 @@
 # Keypering v0.1.0-alpha.0 Release
 
+### [Downloads](https://github.com/nervosnetwork/keypering/releases/tag/0.1.0-alpha.0)
+
 <h2 align="center">Note</h2>
 
 <p align="center">
